@@ -24,7 +24,7 @@ li {
   height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: center;
 }
 @media (max-width: 767px) {
   .container {
@@ -37,7 +37,7 @@ li {
   }
 }
 header {
-  padding: 24px;
+  padding-bottom: 24px;
 }
 header .profile-avatar {
   display: block;
