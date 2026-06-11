@@ -1,3 +1,112 @@
 {
-    "svg.preview.background": "editor"
+  // Editor e UI
+  "window.zoomLevel": -1.3,
+  "editor.fontSize": 16,
+  "terminal.integrated.fontSize": 14,
+  "editor.fontFamily": "Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "chat.editor.fontWeight": "100",
+  "editor.fontWeight": "100",
+  "editor.letterSpacing": -0.5,
+  "editor.glyphMargin": false,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": true,
+  "editor.mouseWheelZoom": true,
+  "explorer.compactFolders": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "GitHub Dark Default",
+  "workbench.startupEditor": "none",
+  "eslint.run": "onSave",
+  "eslint.lintTask.enable": false,
+
+  // Terminal
+  "terminal.integrated.shellIntegration.enabled": true,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.env.osx": {
+    "TERM": "xterm-256color"
+  },
+  "terminal.integrated.shellIntegration.decorationsEnabled": "both",
+
+  // Formatação (BOAS PRÁTICAS)
+  "editor.formatOnSave": false,
+  "editor.insertSpaces": true,
+  "editor.trimAutoWhitespace": true,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  // Identação por linguagem
+  "[html]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[python]": {
+    "editor.tabSize": 4,
+    "editor.defaultFormatter": "ms-python.python",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "[less]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // Ident-Rainbow
+  "indentRainbow.errorColor": "rgba(128,32,96,0.0)",
+  "indentRainbow.ignoreErrorLanguages": [
+    "markdown",
+    "html",
+    "css",
+    "javascript"
+  ],
+
+  // Chat
+  "chat.mcp.gallery.enabled": true,
+
+  // WorkSpaces
+  "git.repositoryScanIgnoredFolders": ["frontend", "docs"],
+  "git.enabled": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "explorer.confirmDragAndDrop": false,
+  "python.defaultInterpreterPath": "./.venv/bin/python",
+  "liveServer.settings.donotShowInfoMsg": true,
+
+  // Copilot
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "html": false
+  },
+
+  // Auto Save
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+
+  // SVG
+  "svg.preview.mode": "svg",
+  "svg.preview.background": "editor",
+
+  // UI
+  "workbench.editor.editorActionsLocation": "titleBar",
+  "chat.viewSessions.orientation": "stacked"
 }
