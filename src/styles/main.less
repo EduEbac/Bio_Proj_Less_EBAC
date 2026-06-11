@@ -1,4 +1,5 @@
-@import "variaveis.less";
+@import "mapas.less";
+
 @breakpointmobile: ~"(max-width: 767px)";
 @breakpointtablet: ~"(min-width: 768px) and (max-width: 1023px)";
 
@@ -18,8 +19,8 @@
 }
 
 body {
-    background-color: @corDeFundo;
-    color: @corDosTextos;
+    background-color: #colors[background-color];
+    color: #colors[textColor];
 }
 
 .container {
@@ -62,5 +63,26 @@ header {
     &-description {
         font-size: 14px;
         opacity: 70%;
+        .marginBottom14();
+    }
+}
+
+.social-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 240px;
+    width: 100%;
+    margin: 0 auto;   
+
+    li {
+      list-style-type: none;
+
+        img {
+        transition: all ease 0.3s;
+
+            &:hover {
+            transform: scale(1.3);
+        }
+      }
     }
 }
