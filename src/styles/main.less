@@ -1,6 +1,27 @@
 @import "variaveis.less";
+@breakpointmobile: ~"(max-width: 767px)";
+@breakpointtablet: ~"(min-width: 768px) and (max-width: 1023px)";
 
 body {
     background-color: @corDeFundo;
     color: @corDosTextos;
 }
+
+.container {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    
+        @media @breakpointmobile {
+            background-color: red;
+            max-width: 70%;
+        }
+
+    @media @breakpointtablet {
+        background-color: yellow;
+        max-width: 80%;
+    }
+
+}
+
+
