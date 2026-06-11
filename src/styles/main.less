@@ -2,6 +2,21 @@
 @breakpointmobile: ~"(max-width: 767px)";
 @breakpointtablet: ~"(min-width: 768px) and (max-width: 1023px)";
 
+.marginBottom8 {
+    margin-bottom: 8px;
+}
+
+.marginBottom14 {
+    margin-bottom: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "roboto", sans-serif;;
+}
+
 body {
     background-color: @corDeFundo;
     color: @corDosTextos;
@@ -13,15 +28,39 @@ body {
     margin: 0 auto;
     
         @media @breakpointmobile {
-            background-color: red;
             max-width: 70%;
         }
 
     @media @breakpointtablet {
-        background-color: yellow;
         max-width: 80%;
     }
-
 }
 
+header {
+    padding: 24px;
 
+    .profile-avatar {
+        display: block;
+        margin: 0 auto 24px;
+        border-radius: 50%;
+    }
+}
+
+.profile-bio {
+    text-align: center;
+
+    &-name {
+        font-size: 16px;
+        .marginBottom8();
+    }
+
+    &-subtitle {
+        font-size: 14px;
+        .marginBottom8();
+    }
+
+    &-description {
+        font-size: 14px;
+        opacity: 70%;
+    }
+}
